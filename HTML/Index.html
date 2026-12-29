@@ -1,10 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> HTML Tags</title>
+    <style>
+        table {
+            border: 2px solid rgb(222, 18, 18);
+        }
+    </style>
 </head>
+
 <body>
     <!-- Headings -->
     <h1>This is a Heading 1</h1>
@@ -42,41 +49,43 @@
     <p>This is a paragraph with a line break.<br>Here is the new line after the break.</p>
 
     <!-- hr Tag -->
-    <p>This is a paragraph before the <hr>horizontal rule.</p>
+    <p>This is a paragraph before the
+        <hr>horizontal rule.
+    </p>
 
     <!-- Ordered List -->
-     <ol>
-        <li >This is Ordered List</li>
-        <li >This is Ordered List</li>
-        <li >This is Ordered List</li>
-        <li >This is Ordered List</li>
-        <li >This is Ordered List</li>
-     </ol>
+    <ol>
+        <li>This is Ordered List</li>
+        <li>This is Ordered List</li>
+        <li>This is Ordered List</li>
+        <li>This is Ordered List</li>
+        <li>This is Ordered List</li>
+    </ol>
 
     <ol reversed>
-        <li >This is Ordered List</li>
-        <li >This is Ordered List</li>
-        <li >This is Ordered List</li>
-        <li >This is Ordered List</li>
-        <li >This is Ordered List</li>
+        <li>This is Ordered List</li>
+        <li>This is Ordered List</li>
+        <li>This is Ordered List</li>
+        <li>This is Ordered List</li>
+        <li>This is Ordered List</li>
     </ol>
 
     <ul>
-        <li >This is Unordered List</li>
+        <li>This is Unordered List</li>
         <li style="list-style: circle;">This is Unordered List</li>
-        <li >This is Unordered List</li>
-        <li >This is Unordered List</li>
-        <li >This is Unordered List</li>
+        <li>This is Unordered List</li>
+        <li>This is Unordered List</li>
+        <li>This is Unordered List</li>
     </ul>
 
     <!-- Anchor Tag -->
-     <a target="_blank" href="https://milinds-portfolio.netlify.app/">Milind's Portfolio</a> <br>
-     <a href="tel: 9876543210">Call Me </a> <br>
-     <a href="mailto: milindtajane1@gmail.com">Mail Me </a> <br>
-     <a href="/HTML/Main Profile Photo.png" download="Milind.png">Download Image</a> <br> <br>
+    <a target="_blank" href="https://milinds-portfolio.netlify.app/">Milind's Portfolio</a> <br>
+    <a href="tel: 9876543210">Call Me </a> <br>
+    <a href="mailto: milindtajane1@gmail.com">Mail Me </a> <br>
+    <a href="/HTML/Main Profile Photo.png" download="Milind.png">Download Image</a> <br> <br>
 
-     <!-- Details Tag -->
-      <details>
+    <!-- Details Tag -->
+    <details>
         <summary>Click here to see more information</summary>
         <ul>
             <li>HTML stands for HyperText Markup Language.</li>
@@ -85,24 +94,67 @@
             <li>HTML elements are represented by tags.</li>
             <li>HTML tags label pieces of content such as headings, paragraphs, and images.</li>
         </ul>
-      </details> <br> <br> <br> <br> <br>
+    </details> <br> <br> <br> <br> <br>
 
-      <!-- Select Tag -->
-      <select name="" id="">
+    <!-- Select Tag -->
+    <select name="" id="">
         <option value="option1">Bread</option>
         <option value="option2">Biscuts</option>
         <option value="option3">Oats</option>
         <option value="option4">Protein Powder</option>
-      </select>
-      <hr>
+    </select>
+    <hr>
 
-      <!-- Image Tag -->
-      <img src="./Main Profile Photo.png" alt="Milind Profile Photo" width="200px" height="200px"> <br> <br>
+    <!-- Image Tag -->
+    <img src="./Main Profile Photo.png" alt="Milind Profile Photo" width="200px" height="200px"> <br> <br>
 
-      <!-- Video Tag -->
+    <!-- Video Tag -->
     <video src="./movie.mp4" controls autoplay muted loop height="500px" width="500px"></video> <br>
 
     <!-- Audio Tag -->
-     <audio src="./horse.ogv" controls loop autoplay muted></audio>
+    <audio src="./horse.ogv" controls loop autoplay muted></audio>
+    <hr> <br>
+
+    <!-- Table Tag -->
+    <table border>
+        <caption>Monthly Sales Report</caption>
+        <thead>
+            <tr>
+                <th scope="col">Month</th>
+                <th scope="col">Revenue</th>
+                <th scope="col">Order</th>
+                <th scope="col">Growth</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">July</th>
+                <td>10000</td>
+                <td>345</td>
+                <td>+32%</td>
+            </tr>
+            <tr>
+                <th scope="row">Aug</th>
+                <td>50000</td>
+                <td>545</td>
+                <td>+42%</td>
+            </tr>
+            <tr>
+                <th scope="row">Sep</th>
+                <td>9000</td>
+                <td>245</td>
+                <td>-22%</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="row">Total</th>
+                <td>₹354787</td>
+                <td>985</td>
+                <td>+123</td>
+            </tr>
+        </tfoot>
+    </table>
 </body>
+
 </html>
